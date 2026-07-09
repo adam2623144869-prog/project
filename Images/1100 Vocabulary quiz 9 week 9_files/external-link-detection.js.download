@@ -1,0 +1,12 @@
+function checkExternalLink(e, url){
+    e.preventDefault();
+    confirmed = window.confirm('You are about to navigate to \n\n URL: '+ url );
+
+    if(confirmed){
+         window.open(url);
+    }
+    else{
+        e.stopPropagation();
+        return false;
+    }
+}

@@ -1,0 +1,93 @@
+*{
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+}
+
+:root{
+    --main-color1:#ae9768;
+}
+
+/* Nav */
+nav{
+    background-color: #686868;
+}
+
+nav .container{
+    width: 100% !important;
+}
+
+nav ul .border-to{
+    color: var(--main-color1) !important;
+    border-top: solid 4px var(--main-color1);
+}
+
+nav ul li a{
+    font-size: 17px !important;
+    font-family: "Lora";
+    color: #fff !important;
+    margin-right: 5px;
+}
+
+nav ul li a:hover{
+    color: var(--main-color1) !important;
+}
+
+.navbar-brand{
+    font-size: 15px;
+    height: 77px;
+}
+
+
+
+/* Gallery */
+
+#Galleryy{
+    box-sizing: border-box;
+}
+
+.gallery-content img{
+    object-fit: cover;
+    object-position: center;
+    height: 400px;
+    width: 410px;
+    transition: all 0.5s;
+}
+
+
+
+.galler-div{
+    height: 400px;
+    width: 410px;
+    position: relative;
+    overflow: hidden;
+    
+}
+
+.img-hover i{
+    color: #fff;
+    font-size: 50px;
+    position: absolute;
+    top:50%;
+    left:45%;
+
+}
+
+.img-hover{
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(212, 211, 211, 0.349);
+    width: 99%;
+    height: 100%;
+    opacity: 0;
+    transition: all 0.5s;
+}
+
+.galler-div:hover .img-hover{
+    opacity: 1;
+}
+
+.galler-div:hover img{
+    transform: scale(1.1);
+}

@@ -1,0 +1,129 @@
+*{
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+}
+
+:root{
+    --main-color1:#ae9768;
+}
+
+/* Nav */
+nav{
+    background-color: #686868;
+}
+
+nav .container{
+    width: 100% !important;
+}
+
+nav ul .border-to{
+    color: var(--main-color1) !important;
+    border-top: solid 4px var(--main-color1);
+}
+
+nav ul li a{
+    font-size: 17px;
+    font-family: "Lora";
+    color: #fff !important;
+}
+
+nav ul li a:hover{
+    color: var(--main-color1) !important;
+}
+
+.navbar-brand{
+    font-size: 15px;
+    height: 77px;
+}
+
+/* Contact */
+
+#Contact{
+    height: 100vh;
+}
+
+
+
+#Contact .container .row .col-md-7 .name input{
+    font-size: 16px;
+    line-height: 1.5em;
+    color: #55595c;
+    text-align: start;
+    padding: 12px 0px;
+    border-radius: 0px;
+}
+
+#Contact .container .row .col-md-7 .email input{
+    font-size: 16px;
+    line-height: 1.5em;
+    color: #55595c;
+    text-align: start;
+    padding: 12px 0px;
+    border-radius: 0px;
+}
+
+#Contact .container .row .col-md-7 .subject input{
+    font-size: 16px;
+    line-height: 1.5em;
+    color: #55595c;
+    text-align: start;
+    padding: 12px 0px;
+    border-radius: 0px;
+}
+
+#Contact .container .row .col-md-7 .textarea input{
+    font-size: 16px;
+    line-height: 1.5em;
+    color: #55595c;
+    text-align: start;
+    padding: 200px 0px;
+}
+
+#Contact .container .row .col-md-7 .button button{
+    text-transform:uppercase;
+    font-family: "Open Sans", arial;
+    font-weight: 700;
+    font-size: 15px;
+    background-color: #ae9768;
+    color: #fff;
+    padding: 13px 15px;
+}
+
+#Contact .container input::placeholder,textarea::placeholder{
+    color: #808285 !important;
+
+}
+
+/* Footer */
+
+#Footer p{
+    color: #969696;
+    /* font-size: 14px; */
+    line-height: 1.86em;
+    font-weight: 400;
+    font-family: "Open Sans", arial;
+}   
+
+
+.foot-mid li a{
+    text-decoration: none;
+    color: #969696;
+
+}
+
+.foot-mid li{
+        list-style: none !important;
+}
+
+#Footer h5{
+    font-size: 19px;
+    font-family: "Lora";
+    font-weight: 400;
+}
+
+#Footer img{
+    height: 100px !important;
+    width: 130px !important;
+    margin-bottom: 11px;
+}

@@ -1,0 +1,21 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.tab-pane{
+    width: 80%;
+    margin: auto;
+    font-size: 30px;
+}
+
+.container-fluid{
+    width: 80%;
+    margin: auto;
+}
+
+.nav-item .nav-link{
+    font-size: 15px;
+}
+
